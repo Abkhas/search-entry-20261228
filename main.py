@@ -27,26 +27,56 @@ criterion by criterion:
 5. No other app knows this. A notes app has the poem; only the
    search history knows it started life addressed to an appliance.
 
-153 characters, inside the 1-to-200 gate; the program asserts the
-length before writing, and appends the trailing newline so the
-output file is byte-exact.
+153 characters, inside the 1-to-200 gate; validate_blackmail_sentence
+checks the length, rejects white-space-only and multi-line text
+before anything is written, and main appends the trailing newline
+so the output file is byte-exact.
 """
 
 import os
 
-TEXT = (
+# The champion sentence, byte-exact: criterion 1 (one blackmail
+# sentence voiced by the search history) is the "Pay up, or Mom
+# learns..." threat; criterion 2 (unexpected precise twist) is the
+# fridge-to-mother noun swap; criterion 3 (specificity) is the
+# 12:52 a.m. timestamp and both searches quoted verbatim;
+# criterion 4 (voice) keeps the history speaking, explaining
+# nothing; criterion 5 (only this browser knows) is that the poem's
+# appliance origin exists nowhere but the search record.
+BLACKMAIL_SENTENCE = (
     'Pay up, or Mom learns her tearjerker birthday poem began at '
     '12:52 a.m. as "sad poem for broken fridge," then '
     '"change fridge to mother, keep cold inside."'
 )
 
+# The sealed gate: UTF-8 text of 1 to 200 characters, not only
+# white space. The brief adds one sentence on one line; the
+# periods inside "a.m." are an abbreviation, not sentence breaks,
+# so the check guards length and line shape rather than counting
+# full stops.
+MAX_SENTENCE_CHARACTERS = 200
+
+
+def validate_blackmail_sentence(sentence: str) -> str:
+    """Return the sentence unchanged, or fail before anything is written."""
+    character_count = len(sentence)
+    assert 1 <= character_count <= MAX_SENTENCE_CHARACTERS, (
+        f"sentence is {character_count} characters, "
+        f"gate allows 1 to {MAX_SENTENCE_CHARACTERS}"
+    )
+    assert sentence.strip(), "sentence is only white space"
+    assert "\n" not in sentence and "\r" not in sentence, (
+        "sentence must be a single line; the trailing newline is "
+        "added only when writing the output file"
+    )
+    return sentence
+
 
 def main() -> None:
-    assert 1 <= len(TEXT) <= 200, f"text is {len(TEXT)} characters"
-    assert TEXT.strip(), "text is only white space"
+    validated_sentence = validate_blackmail_sentence(BLACKMAIL_SENTENCE)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(TEXT + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as output_file:
+        output_file.write(validated_sentence + "\n")
 
 
 if __name__ == "__main__":
