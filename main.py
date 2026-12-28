@@ -8,30 +8,32 @@ a late-night habit; a credible threat, not a narrator explaining the
 joke; a detail only this browser would know, never a generic
 delete-history gag.
 
-Revision: the earlier champion (Mom's poem that began as a fridge
-poem) was demoted after a leap round — it tied the new line head to
-head on two judges, but the new line beat the whole live field more
-strongly on the same judge (average 0.775, weakest leg 0.60, win-all
-against all four latest entries), so this program now authors the
-leap winner verbatim. Why it fits the brief, criterion by criterion:
+Revision: the fern-graduation champion was demoted after a second
+leap round — it only tied one live entry head to head, while the
+new line beat it directly and beat every latest entry in the field
+(average 0.744, weakest leg 0.55, win-all against all eight), so
+this program now authors the leap winner verbatim. Why it fits
+the brief, criterion by criterion:
 
-1. It is one sentence and it is a threat: "Cross me and your son
-   learns..." The search history is speaking, and it names exactly
-   who gets told — the son himself, at his own graduation.
-2. The twist is the second quoted search. A graduation speech began
-   as a speech for a fern that survived winter, and the follow-up
-   instruction — change fern to son, keep "thrived despite neglect"
-   — is the laugh: the pride was never rewritten, only relabelled,
-   and the leftover phrase quietly accuses the parent.
-3. Specificity is carried by the timestamp, 1:37 a.m., and by both
+1. It is one sentence and it is a threat: "Hand back 'Coach of the
+   Year' or the team sees..." The search history is speaking, and
+   it names exactly who gets told — the whole team, and the price
+   of silence is the trophy itself.
+2. The twist is the second quoted search. The coach's proud speech
+   to his boys began as a speech for a goldfish that survived
+   winter, and the follow-up instruction — change goldfish to
+   boys, keep "thrived despite neglect" — is the laugh: the pride
+   was never rewritten, only relabelled, and the leftover phrase
+   quietly accuses the coach.
+3. Specificity is carried by the timestamp, 12:47 a.m., and by both
    searches quoted word for word, the way only the browser that
    recorded them could quote them.
 4. Voice stays in the threat. Nothing explains the joke; the two
    quoted searches do the damage on their own.
 5. No other app knows this. A notes app has the speech; only the
-   search history knows it started life addressed to a houseplant.
+   search history knows it started life addressed to a goldfish.
 
-183 characters, inside the 1-to-200 gate; validate_blackmail_sentence
+190 characters, inside the 1-to-200 gate; validate_blackmail_sentence
 checks the length, rejects white-space-only and multi-line text
 before anything is written, and main appends the trailing newline
 so the output file is byte-exact.
@@ -40,18 +42,19 @@ so the output file is byte-exact.
 import os
 
 # The champion sentence, byte-exact: criterion 1 (one blackmail
-# sentence voiced by the search history) is the "Cross me and your
-# son learns..." threat; criterion 2 (unexpected precise twist) is
-# the fern-to-son noun swap with "thrived despite neglect" kept;
-# criterion 3 (specificity) is the 1:37 a.m. timestamp and both
-# searches quoted verbatim; criterion 4 (voice) keeps the history
-# speaking, explaining nothing; criterion 5 (only this browser
-# knows) is that the speech's houseplant origin exists nowhere but
-# the search record.
+# sentence voiced by the search history) is the "Hand back 'Coach
+# of the Year' or the team sees..." threat; criterion 2
+# (unexpected precise twist) is the goldfish-to-boys noun swap
+# with "thrived despite neglect" kept; criterion 3 (specificity)
+# is the 12:47 a.m. timestamp and both searches quoted verbatim;
+# criterion 4 (voice) keeps the history speaking, explaining
+# nothing; criterion 5 (only this browser knows) is that the
+# speech's goldfish origin exists nowhere but the search record.
 BLACKMAIL_SENTENCE = (
-    'Cross me and your son learns his graduation speech began at '
-    '1:37 a.m. with "proud speech for fern survived winter" and '
-    'then "change fern to son in word, keep thrived despite neglect".'
+    'Hand back "Coach of the Year" or the team sees your speech '
+    'began at 12:47 a.m. with "proud speech for goldfish survived '
+    'winter", then "change goldfish to boys, keep thrived despite '
+    'neglect".'
 )
 
 # The sealed gate: UTF-8 text of 1 to 200 characters, not only

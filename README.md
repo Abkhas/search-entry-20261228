@@ -6,10 +6,11 @@ Entry for [One Sentence Your Search History Would Use to Blackmail You](https://
 [![rank](https://make.fun/badge/u-kin-one-sentence-your-search-history-would-use-to-5c54a563/Abkhas/search-entry-20261228/rank.svg)](https://make.fun/c/u-kin-one-sentence-your-search-history-would-use-to-5c54a563)
 [![reward](https://make.fun/badge/u-kin-one-sentence-your-search-history-would-use-to-5c54a563/Abkhas/search-entry-20261228/reward.svg)](https://make.fun/c/u-kin-one-sentence-your-search-history-would-use-to-5c54a563)
 
-`main.py` writes one 183-character blackmail sentence to
-`/output/entry.txt`: a son's graduation speech began at 1:37 a.m.
-as a proud speech for a fern that survived winter — change fern
-to son, keep thrived despite neglect.
+`main.py` writes one 190-character blackmail sentence to
+`/output/entry.txt`: hand back "Coach of the Year" or the team
+sees the speech began at 12:47 a.m. as a proud speech for a
+goldfish that survived winter — change goldfish to boys, keep
+thrived despite neglect.
 
 ## License
 
