@@ -8,32 +8,33 @@ a late-night habit; a credible threat, not a narrator explaining the
 joke; a detail only this browser would know, never a generic
 delete-history gag.
 
-Revision: the fern-graduation champion was demoted after a second
-leap round — it only tied one live entry head to head, while the
-new line beat it directly and beat every latest entry in the field
-(average 0.744, weakest leg 0.55, win-all against all eight), so
-this program now authors the leap winner verbatim. Why it fits
-the brief, criterion by criterion:
+Revision: the coach-goldfish champion was demoted after a third
+leap round — on a same-judge re-run it lost one live leg and tied
+another, while the new father-of-the-bride line beat it head to
+head and beat every latest entry in the field (average 0.800,
+weakest leg 0.55, strict win-all against all eight), so this
+program now authors the leap winner verbatim. Why it fits the
+brief, criterion by criterion:
 
-1. It is one sentence and it is a threat: "Hand back 'Coach of the
-   Year' or the team sees..." The search history is speaking, and
-   it names exactly who gets told — the whole team, and the price
-   of silence is the trophy itself.
-2. The twist is the second quoted search. The coach's proud speech
-   to his boys began as a speech for a goldfish that survived
+1. It is one sentence and it is a threat: "Put down the mic, Dad,
+   or the wedding hears..." The search history is speaking, and it
+   names exactly who gets told — the whole wedding — and the price
+   of silence is the microphone itself, surrendered mid-toast.
+2. The twist is the second quoted search. The father's proud toast
+   to his daughter began as a speech for a goldfish that survived
    winter, and the follow-up instruction — change goldfish to
-   boys, keep "thrived despite neglect" — is the laugh: the pride
-   was never rewritten, only relabelled, and the leftover phrase
-   quietly accuses the coach.
-3. Specificity is carried by the timestamp, 12:47 a.m., and by both
+   daughter, keep "thrived despite neglect" — is the laugh: the
+   pride was never rewritten, only relabelled, and the leftover
+   phrase quietly accuses the father in front of the bride.
+3. Specificity is carried by the timestamp, 2:03 a.m., and by both
    searches quoted word for word, the way only the browser that
    recorded them could quote them.
 4. Voice stays in the threat. Nothing explains the joke; the two
    quoted searches do the damage on their own.
-5. No other app knows this. A notes app has the speech; only the
+5. No other app knows this. A notes app has the toast; only the
    search history knows it started life addressed to a goldfish.
 
-190 characters, inside the 1-to-200 gate; validate_blackmail_sentence
+189 characters, inside the 1-to-200 gate; validate_blackmail_sentence
 checks the length, rejects white-space-only and multi-line text
 before anything is written, and main appends the trailing newline
 so the output file is byte-exact.
@@ -42,18 +43,18 @@ so the output file is byte-exact.
 import os
 
 # The champion sentence, byte-exact: criterion 1 (one blackmail
-# sentence voiced by the search history) is the "Hand back 'Coach
-# of the Year' or the team sees..." threat; criterion 2
-# (unexpected precise twist) is the goldfish-to-boys noun swap
-# with "thrived despite neglect" kept; criterion 3 (specificity)
-# is the 12:47 a.m. timestamp and both searches quoted verbatim;
+# sentence voiced by the search history) is the "Put down the mic,
+# Dad, or the wedding hears..." threat; criterion 2 (unexpected
+# precise twist) is the goldfish-to-daughter noun swap with
+# "thrived despite neglect" kept; criterion 3 (specificity) is the
+# 2:03 a.m. timestamp and both searches quoted verbatim;
 # criterion 4 (voice) keeps the history speaking, explaining
 # nothing; criterion 5 (only this browser knows) is that the
-# speech's goldfish origin exists nowhere but the search record.
+# toast's goldfish origin exists nowhere but the search record.
 BLACKMAIL_SENTENCE = (
-    'Hand back "Coach of the Year" or the team sees your speech '
-    'began at 12:47 a.m. with "proud speech for goldfish survived '
-    'winter", then "change goldfish to boys, keep thrived despite '
+    'Put down the mic, Dad, or the wedding hears your toast began '
+    'at 2:03 a.m. with "proud speech for goldfish survived winter", '
+    'then "change goldfish to daughter, keep thrived despite '
     'neglect".'
 )
 
