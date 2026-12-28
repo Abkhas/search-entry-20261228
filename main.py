@@ -8,13 +8,13 @@ a late-night habit; a credible threat, not a narrator explaining the
 joke; a detail only this browser would know, never a generic
 delete-history gag.
 
-Revision: the father-of-the-bride champion was refined after an
-eleventh leap round — the new line beat it head to head on two
-judges (0.70 and 0.75) and beat every latest entry in the field
-(average 0.825, weakest leg 0.70, strict win-all against all
+Revision: the father-of-the-bride champion was refined after a
+twelfth leap round — the new line beat it head to head on two
+judges (0.70 and 0.60) and beat every latest entry in the field
+(average 0.850, weakest leg 0.80, strict win-all against all
 eight), so this program now authors the leap winner verbatim. The
-only change is a third edit instruction, "cut flushing", appended
-to the quoted 2:03 a.m. rewrite request. Why it fits the brief,
+only changes are "twice" appended to the third edit instruction
+"cut flushing" and "at" dropped before 2:03 a.m. Why it fits the brief,
 criterion by criterion:
 
 1. It is one sentence and it is a threat: "Put down the mic, Dad,
@@ -27,10 +27,10 @@ criterion by criterion:
    daughter, keep "thrived despite neglect" — is the laugh: the
    pride was never rewritten, only relabelled, and the leftover
    phrase quietly accuses the father in front of the bride.
-3. The third edit beat, "cut flushing", lands last and darkest:
-   two flat words implying the father scrubbed a corpse-disposal
-   line out of the daughter metaphor, the kind of detail only the
-   browser that recorded the whole 2:03 a.m. session could know.
+3. The third edit beat, "cut flushing twice", lands last and
+   darkest: three flat words implying the father scrubbed two
+   corpse-disposal lines out of the daughter metaphor, the kind
+   of detail only the browser that recorded the whole 2:03 a.m. session could know.
 4. Specificity is carried by the timestamp, 2:03 a.m., and by both
    searches quoted word for word, the way only the browser that
    recorded them could quote them.
@@ -38,7 +38,7 @@ criterion by criterion:
    quoted searches do the damage on their own, and no other app
    knows the toast started life addressed to a goldfish.
 
-195 characters, inside the 1-to-200 gate; validate_blackmail_sentence
+198 characters, inside the 1-to-200 gate; validate_blackmail_sentence
 checks the length, rejects white-space-only and multi-line text
 before anything is written, and main appends the trailing newline
 so the output file is byte-exact.
@@ -51,16 +51,16 @@ import os
 # Dad, or the wedding hears..." threat; criterion 2 (unexpected
 # precise twist) is the goldfish-to-daughter noun swap with
 # "thrived despite neglect" kept; criterion 3 (the third edit beat)
-# is "cut flushing", implying a disposal line was scrubbed from
-# the metaphor; criterion 4 (specificity) is the 2:03 a.m.
+# is "cut flushing twice", implying two disposal lines were
+# scrubbed from the metaphor; criterion 4 (specificity) is the 2:03 a.m.
 # timestamp and both searches quoted verbatim; criterion 5 (only
 # this browser knows) is that the toast's goldfish origin and the
-# cut flushing line exist nowhere but the search record.
+# cut flushing twice lines exist nowhere but the search record.
 BLACKMAIL_SENTENCE = (
-    'Put down the mic, Dad, or the wedding hears it began at '
+    'Put down the mic, Dad, or the wedding hears it began '
     '2:03 a.m. with "proud speech for goldfish survived winter", '
     'then "change goldfish to daughter, keep thrived despite '
-    'neglect, cut flushing".'
+    'neglect, cut flushing twice".'
 )
 
 # The sealed gate: UTF-8 text of 1 to 200 characters, not only
